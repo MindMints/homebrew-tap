@@ -1,6 +1,6 @@
 cask "sukoon" do
-  version "1.6.10"
-  sha256 "d241ee007498f20806cc08b0d39c5004ac4f84505cadbf2c8952c29accf9bd74"
+  version "2.0.0"
+  sha256 "288983e68a0a4a9805d5b0e7c6bacfbd21544ced2d8ea435eef9c98ece7644ea"
 
   url "https://github.com/MindMints/Sukoon-updates/releases/download/v#{version}/Sukoon-#{version}.zip"
   name "Sukoon"
